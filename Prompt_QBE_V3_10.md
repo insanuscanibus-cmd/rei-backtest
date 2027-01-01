@@ -328,8 +328,8 @@ Ambas saem das **aprovadas** (§22), comparadas no mesmo período.
 `{ATIVO}{TFs}{VERSÃO}{SIGLA}\\\\\\\\\\\\\\\[-pyr…]\\\\\\\\\\\\\\\[-x…]`, sem espaços; nos nomes, `M` = minuto.
 
 * Ativo: `B`=BTC, `S`=SOL, `E`=ETH (combos: ativo + TFs por perna).
-* Foco (após a versão): `R` Retorno, `D` Drawdown, `W` Win Rate, `SH` Sharpe (nunca `S` = SOL), `SO` Sortino, `P` PF, `SC` Score, `V` Volatilidade, `T` Tendência, `M` Momentum, `BO` Breakout, `MR` Mean Reversion.
-* Ex.: `S4H50R`, `S4H50R-pyr100%`, `S4H50R-x2`, `S4H50R-pyr100%-x2`, `S5M4H1D50R-pyr100%-x2`, `S4HB4HS1D50R-pyr100%-x2`.
+* Foco (após a versão): `R` Retorno, `D` Drawdown, `W` Win Rate, `SH` Sharpe (nunca `S` = SOL), `SO` Sortino, `P` PF, `SC` Score, `V` Volatilidade, `T` Tendência, `M` Momentum, `BO` Breakout, `SP` Spot, `MR` Mean Reversion.
+* Ex.: `S4H50RSP`, `S4H50R-pyr100%`, `S4H50R-x2`, `S4H50R-pyr100%-x2`, `S5M4H1D50R-pyr100%-x2`, `S4HB4HS1D50R-pyr100%-x2`.
 * ID interno único e imutável; regra diferente = versão nova; legenda completa.
 
 ## 32\. Relatórios
