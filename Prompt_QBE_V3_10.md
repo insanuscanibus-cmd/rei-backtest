@@ -65,7 +65,7 @@ Não baixar trades, aggTrades ou bookTicker em massa. **Até o congelamento, usa
 
 ## 5\. Timeframes (TF)
 
-* Se não for solicitado o timeframe, Descobrir ou receber a lista, sem fixar no código (15m, 1h, 2h, 4h, 6h, 12h, 1d e compatíveis). **`1m` = minuto; `1M` na Binance é mês** (arquivos: `1mo`).
+* Se não for solicitado os timeframes, padrão 15m, 1h, 2h, 4h e 1D; 6h e 12h opcional, se houver dados e orçamento (§39) **`1m` = minuto; `1M` na Binance é mês** (arquivos: `1mo`).
 * Separar regime, tendência, entrada, saída, execução, stop, liquidação e liquidez (o TF de liquidez independe do de sinal).
 * TF superior só após fechar, alinhado por **close\_time** (pela abertura vaza futuro).
 
