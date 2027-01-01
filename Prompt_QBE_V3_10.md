@@ -167,7 +167,7 @@ bps por lado, **já com +10%** do usuário (não reaplicar).
 1. Long/Cash, regime 1D, médias, momentum, volatilidade, tamanho por risco.
 2. Donchian, breakouts, Supertrend, ATR, trailing, RSI, Bollinger, ADX, canais de volatilidade, filtros de tendência/volume.
 3. Multi-TF, parciais, reentrada, tendência, reversão à média, alternância de regimes.
-4. Long/Short, shorts independentes, pyr, alavancagem, portfólios.
+4. Long/Short juntos, long apenas, shorts apenas, pyr, alavancagem, portfólios.
 
 **Família obrigatória, PRIME SWING PRO:** média móvel (tendência), Supertrend (timing), ATR (volatilidade), RSI + Bollinger (parciais); entrada só após fechamento fora da banda (rompimento e reversão como variantes); saída por sinal oposto ou TP; sem averaging down. Sem parâmetros fornecidos: declarar a grade antes de testar (§39); cada variante é hipótese independente. Fazer **ablação** (um componente por vez) e preferir a mais simples se a complexidade não trouxer ganho robusto.
 
